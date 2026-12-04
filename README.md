@@ -82,6 +82,6 @@ desmos/
 * **`evaluation/oops/README.md`**: documentation and assessment of the pitfalls identified by OOPS!.
 * **`img/`**: graphical documentation of the ontology and its main modeling components.
 
-**Author:** Enrica Bruno  
+**Author:** Anonymous (for peer review)  
 **Version:** 1.2.0  
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
